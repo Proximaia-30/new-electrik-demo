@@ -42,3 +42,4 @@ Licenças: componentes da comunidade 21st.dev, uso livre conforme Termos do mark
 - Search Console: aprovado (propriedade https://proximaia-30.github.io/new-electrik-demo/ verificada por metatag em 03/dez)
 - Ahrefs Webmaster Tools: aprovado (projeto verificado via GSC, auditoria concluída 03/dez: Health 100%, 11 URLs, 0 erros; 2 avisos esperados de demo: noindex/nofollow; meta description curta corrigida na v6.1; rotina semanal quinta 18h)
 - Bing Webmaster Tools: aprovado (site importado do GSC em 03/dez)
+- v6.3 (03/dez): seção "Veja de perto" (fotos de detalhe da G15: farol, painel, banco) removida a pedido do Douglas - imagens ruins e desconectadas do produto. Substituída por "Como funciona" (3 passos da consulta via WhatsApp), mantendo o corpo da página.
