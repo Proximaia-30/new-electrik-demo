@@ -1,0 +1,36 @@
+# New Electrik — demo de prospecção (Próxima IA)
+
+- URL publicada: https://proximaia-30.github.io/new-electrik-demo/
+- Teste de cartão OG no WhatsApp: https://proximaia-30.github.io/new-electrik-demo/?v=8 (aprovado em 03/dez, cartão renderiza imagem+título+descrição)
+- Loja: New Electrik (@newelectrikmarica), Maricá - RJ. Scooters e bikes elétricas.
+- Identidade: preto + verde-lima #cfe53a, N bolt do Instagram, nome "New Electrik" no H1.
+- Crédito obrigatório: "Demo criada pela Próxima IA."
+
+## Proposta
+Hero animado, cena de rolagem da G15, seção "Veja de perto", fachada, clientes, CTA WhatsApp, catálogo 360 (v6, em produção) dos modelos X13, V20 Mini e V40 Pro com ângulos fiéis gerados no Flow a partir de fotos oficiais + referências Pinterest. Ângulos reconstruídos são identificados como ilustrativos. Preços "Sob consulta" (exceção: V20 Mini R$ 6.500, fonte: card oficial da loja).
+
+## Fontes dos ativos
+- Fotos oficiais: Instagram @newelectrikmarica (cards de fundo branco: X13 = post DgZxQJLlURl; V20 Mini = DfXEP4HBH6Q; V40 Pro = DfXD5ZdM9TV; G15 = post da G15; fachada = frame de reel; cliente = reel DXMudo_kdjl @cantorjeef, autorização pendente).
+- Referências Pinterest (validação de ângulos): buscas "Inow V20 Mini ebike", "Inow V40 Pro ebike", "citycoco X13 scooter azul" em 03/dez/2026. Arquivos locais: /tmp/pin/{v20,v40,x13}/. Links dos pins a registrar.
+- Geração: Google Flow (Nano Banana 2.1), projeto "dez. 03 - 17:38" / sessão "Union Jack Electric S...", conta proximaia2030@gmail.com.
+
+## Referências de design (21st.dev)
+PENDENTE - registrar links e licenças.
+
+## Desenvolver, testar, publicar
+- Fonte: index.html (HTML único, estático). Sem build.
+- Testes: Lighthouse mobile (último: 96/96/96, LCP 2.7s, CLS 0.005), verificação 390px e 1440px com screenshots, teste de cartão OG no WhatsApp antes da abordagem.
+- Publicar: push na branch main -> GitHub Pages (repo Proximaia-30/new-electrik-demo).
+
+## Checklist de entrega (fluxo v2)
+- Mídia WebP + lazy abaixo da dobra: aprovado
+- CLS com dimensões reservadas: aprovado (0.005)
+- SEO título/descrição/noindex: aprovado (noindex por ser demo)
+- Open Graph + teste no WhatsApp: aprovado (03/dez, og.jpg 1200x630 52.8 KB)
+- Schema LocalBusiness: presente; validação no validator.schema.org: pendente
+- Pixels desativados: aprovado (nenhum)
+- Responsividade 390/820/1440: aprovado (v5.3)
+- Acabamento (sem placeholders/links de teste): aprovado
+- Auditoria Lighthouse/PageSpeed: aprovado; refazer após v6
+- Catálogo 360 X13/V20/V40: em produção
+- Autorização reel @cantorjeef: pendente (Douglas)
