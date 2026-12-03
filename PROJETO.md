@@ -12,10 +12,15 @@ Hero animado, cena de rolagem da G15, seção "Veja de perto", fachada, clientes
 ## Fontes dos ativos
 - Fotos oficiais: Instagram @newelectrikmarica (cards de fundo branco: X13 = post DgZxQJLlURl; V20 Mini = DfXEP4HBH6Q; V40 Pro = DfXD5ZdM9TV; G15 = post da G15; fachada = frame de reel; cliente = reel DXMudo_kdjl @cantorjeef, autorização pendente).
 - Referências Pinterest (validação de ângulos): buscas "Inow V20 Mini ebike", "Inow V40 Pro ebike", "citycoco X13 scooter azul" em 03/dez/2026. Arquivos locais: /tmp/pin/{v20,v40,x13}/. Links dos pins a registrar.
-- Geração: Google Flow (Nano Banana 2.1), projeto "dez. 03 - 17:38" / sessão "Union Jack Electric S...", conta proximaia2030@gmail.com.
+- Geração: Google Flow (Nano Banana 2.1), projeto "dez. 03 - 17:38" / sessão "Electric Bike and Scooter Catalog", conta proximaia2030@gmail.com. 12 frames (4 por modelo), 1376x768 WebP.
 
 ## Referências de design (21st.dev)
-PENDENTE - registrar links e licenças.
+Pesquisa em 03/dez/2026 (conta Próxima IA no 21st.dev, criada em 02/dez). Referências de card de produto e galeria para o catálogo:
+- https://21st.dev/@ruixen.ui/components/product-image-card (Product Image Card)
+- https://21st.dev/@beratberkayg/components/product-card-1 (Product Card)
+- https://21st.dev/@shadcnblockscom/components/gallery4 (Gallery com cards de imagem)
+Licenças: componentes da comunidade 21st.dev, uso livre conforme Termos do marketplace (https://21st.dev/terms); o catálogo final foi implementado em HTML/CSS próprio inspirado nesses padrões (nenhum código copiado).
+- Repositório de princípios: https://github.com/kylezantos/design-principles (consulta de tipografia, espaçamento e hierarquia).
 
 ## Desenvolver, testar, publicar
 - Fonte: index.html (HTML único, estático). Sem build.
@@ -31,6 +36,9 @@ PENDENTE - registrar links e licenças.
 - Pixels desativados: aprovado (nenhum)
 - Responsividade 390/820/1440: aprovado (v5.3)
 - Acabamento (sem placeholders/links de teste): aprovado
-- Auditoria Lighthouse/PageSpeed: aprovado; refazer após v6
-- Catálogo 360 X13/V20/V40: em produção
+- Auditoria Lighthouse/PageSpeed: aprovado (v5.3); refazer após v6: pendente
+- Catálogo multi-ângulo X13/V20/V40 (4 ângulos cada, arrastar para girar): aprovado (v6, 03/dez)
 - Autorização reel @cantorjeef: pendente (Douglas)
+- Search Console (nova propriedade new-electrik-demo, tag meta publicada na v6): verificação pendente
+- Ahrefs Webmaster Tools (auditoria do site): pendente
+- Bing Webmaster Tools: pendente
