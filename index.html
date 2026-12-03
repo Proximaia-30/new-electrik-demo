@@ -99,6 +99,29 @@ footer a{text-decoration:underline}
 .ghost{animation:ghostin 1.4s ease-out both}
 .nav .btn{animation:rise .8s 1.1s both}
 @media(prefers-reduced-motion:reduce){.ride .stick::before,.ride .stick::after,.hd .tag,.hd h1,.hd .sub,.ghost,.nav .btn{animation:none;opacity:1}.ride .stick::after{display:none}}
+
+/* v4 fixes: phone layout */
+.nav{background:rgba(244,244,240,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.vp figure img{aspect-ratio:auto!important;height:auto!important;object-fit:contain!important}
+.vp .g{align-items:start}
+.store .ph{aspect-ratio:auto!important}
+.store .ph img{position:static!important;inset:auto!important;height:auto!important;transform:none!important;object-fit:contain!important}
+.cl .c img{max-height:none!important;height:auto!important;object-fit:contain!important;max-width:360px;margin:0 auto}
+.vp,.cl{scroll-margin-top:70px}
+.vp .feat2{margin:0 0 26px;max-width:620px;color:#41443d;line-height:1.55;font-size:15px}
+@media(max-width:819px){
+ .hd{top:11svh}
+ h1{font-size:clamp(32px,9.2vw,60px)}
+ .sub{font-size:14px;margin-top:12px}
+ .bike{width:96vw;top:47svh}
+ .road{top:calc(47svh + 96vw*.74)}
+ .ghost{top:16svh}
+ .feat{display:none}
+ .specs{bottom:2svh;gap:5px;right:80px}footer{padding-right:80px!important}.store .ph{max-width:360px}
+ .chip{padding:8px 4px;text-align:center}.chip b{font-size:15px;white-space:nowrap}.chip span{font-size:7.5px;letter-spacing:.04em}
+ .name{top:13svh}
+}
+@media(min-width:820px){.vp .feat2{display:none}}
 </style>
 </head>
 <body>
@@ -123,13 +146,13 @@ footer a{text-decoration:underline}
 
 <div class="mq" aria-hidden="true"><div id="mqt"><span>SCOOTERS</span><span>BIKES ELÉTRICAS</span><span>TRICICLOS</span><span>MANUTENÇÃO</span><span>PEÇAS</span><span>SCOOTERS</span><span>BIKES ELÉTRICAS</span><span>TRICICLOS</span><span>MANUTENÇÃO</span><span>PEÇAS</span></div></div>
 
-<section class="vp"><div class="tag">Veja de perto</div><h2>A G15 como ela é,<br>na loja.</h2><div class="g">
+<section class="vp"><div class="tag">Veja de perto</div><h2>A G15 como ela é,<br>na loja.</h2><p class="feat2">Bateria de lítio removível · NFC · Bluetooth · piloto automático · modo parking e marcha ré · freios hidráulicos · proteção IP65 · banco com encosto para dois passageiros.</p><div class="g">
 <figure><img src="ver-frente.jpg" alt="Frente da scooter G15 branca com farol de LED, na loja" loading="lazy"><figcaption>Frente e farol de LED</figcaption></figure>
 <figure><img src="ver-painel.jpg" alt="Painel digital da scooter G15" loading="lazy"><figcaption>Painel digital</figcaption></figure>
 <figure><img src="ver-banco.jpg" alt="Banco acolchoado de uma scooter da loja" loading="lazy"><figcaption>Banco acolchoado (modelo da loja)</figcaption></figure></div></section>
 
 <section class="pad dark store">
-<div class="ph"><img id="sp" src="store.jpg" alt="Fachada da New Electrik em Maricá (foto do perfil @newelectrikmarica)" loading="lazy"></div>
+<div class="ph"><img id="sp" src="store.jpg" alt="Fachada da New Electrik em Maricá, com as scooters na calçada (frame de vídeo público)" loading="lazy"></div>
 <div>
 <div class="tag rv" style="color:var(--lime)">A loja</div>
 <h2 class="rv">Compre, <em>ande</em> e conte com a gente depois.</h2>
@@ -162,9 +185,9 @@ function tick(){
  var w=innerWidth,bw=bike.offsetWidth,p=prog(ride);
  if(!rm){
   var start=w*1.05,end=w<820?(w-bw)/2:(w-bw)*.55;
-  var e=Math.min(1,p/.62);e=1-Math.pow(1-e,2.2);var pk=.9*intro;e=pk+e*(1-pk);
+  var e=Math.min(1,p/.62);e=1-Math.pow(1-e,2.2);var pk=(w<820?1:.9)*intro;e=pk+e*(1-pk);
   var x=start+(end-start)*e;
-  bike.style.transform="translate3d("+x+"px,0,0)";
+  bike.style.transform="translate3d("+x+"px,"+(w<820?-p*24:0)+"px,0)";
   gh.style.transform="translate3d("+((.5-p)*w*.35)+"px,0,0)";
   hd.style.opacity=Math.max(0,1-p*3.2);hd.style.transform="translate3d(0,"+(-p*60)+"px,0)";
   var r=mq.parentElement.getBoundingClientRect();mq.style.transform="translate3d("+(-(r.top/innerHeight)*160-120)+"px,0,0)";
