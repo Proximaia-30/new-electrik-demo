@@ -32,13 +32,13 @@ Licenças: componentes da comunidade 21st.dev, uso livre conforme Termos do mark
 - CLS com dimensões reservadas: aprovado (0.005)
 - SEO título/descrição/noindex: aprovado (noindex por ser demo)
 - Open Graph + teste no WhatsApp: aprovado (03/dez, og.jpg 1200x630 52.8 KB)
-- Schema LocalBusiness: presente; validação no validator.schema.org: pendente
+- Schema LocalBusiness: aprovado (validator.schema.org, 03/dez: 0 erros, 0 avisos)
 - Pixels desativados: aprovado (nenhum)
 - Responsividade 390/820/1440: aprovado (v5.3)
 - Acabamento (sem placeholders/links de teste): aprovado
 - Auditoria Lighthouse/PageSpeed: aprovado (v5.3); refazer após v6: pendente
 - Catálogo multi-ângulo X13/V20/V40 (4 ângulos cada, arrastar para girar): aprovado (v6, 03/dez)
 - Autorização reel @cantorjeef: pendente (Douglas)
-- Search Console (nova propriedade new-electrik-demo, tag meta publicada na v6): verificação pendente
-- Ahrefs Webmaster Tools (auditoria do site): pendente
-- Bing Webmaster Tools: pendente
+- Search Console: aprovado (propriedade https://proximaia-30.github.io/new-electrik-demo/ verificada por metatag em 03/dez)
+- Ahrefs Webmaster Tools: aprovado (projeto verificado via GSC, auditoria concluída 03/dez: Health 100%, 11 URLs, 0 erros; 2 avisos esperados de demo: noindex/nofollow; meta description curta corrigida na v6.1; rotina semanal quinta 18h)
+- Bing Webmaster Tools: aprovado (site importado do GSC em 03/dez)
