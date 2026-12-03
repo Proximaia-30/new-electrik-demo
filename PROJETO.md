@@ -7,7 +7,7 @@
 - Crédito obrigatório: "Demo criada pela Próxima IA."
 
 ## Proposta
-Hero animado, cena de rolagem da G15, seção "Veja de perto", fachada, clientes, CTA WhatsApp, catálogo 360 (v6, em produção) dos modelos X13, V20 Mini e V40 Pro com ângulos fiéis gerados no Flow a partir de fotos oficiais + referências Pinterest. Ângulos reconstruídos são identificados como ilustrativos. Preços "Sob consulta" (exceção: V20 Mini R$ 6.500, fonte: card oficial da loja).
+Hero animado, cena de rolagem da G15, seção "Veja de perto", fachada, clientes, CTA WhatsApp, catálogo 360 (v6, em produção) dos modelos X13, V20 Mini e V40 Pro com ângulos fiéis gerados no Flow a partir de fotos oficiais + referências Pinterest. Ângulos reconstruídos são identificados como ilustrativos. REGRA PERMANENTE (Douglas, 03/dez): preço NÃO entra em site nenhum. Todos os cards usam "Consultar disponibilidade". (Removidos na v6.2: R$ 6.500 da V20 Mini e "a partir de R$ 199" de pneus.)
 
 ## Fontes dos ativos
 - Fotos oficiais: Instagram @newelectrikmarica (cards de fundo branco: X13 = post DgZxQJLlURl; V20 Mini = DfXEP4HBH6Q; V40 Pro = DfXD5ZdM9TV; G15 = post da G15; fachada = frame de reel; cliente = reel DXMudo_kdjl @cantorjeef, autorização pendente).
