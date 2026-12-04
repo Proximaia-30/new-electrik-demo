@@ -36,7 +36,7 @@ Licenças: componentes da comunidade 21st.dev, uso livre conforme Termos do mark
 - Pixels desativados: aprovado (nenhum)
 - Responsividade 390/820/1440: aprovado (v5.3)
 - Acabamento (sem placeholders/links de teste): aprovado
-- Auditoria Lighthouse/PageSpeed: aprovado (v5.3); refazer após v6: pendente
+PageSpeed/Lighthouse mobile (04/dez 09:26, Lighthouse local, v6.3): Desempenho 95, Acessibilidade 100, Boas práticas 96, SEO 63 (única perda: noindex intencional da demo; sem o noindex seria 100).
 - Catálogo multi-ângulo X13/V20/V40 (4 ângulos cada, arrastar para girar): aprovado (v6, 03/dez)
 - Autorização reel @cantorjeef: pendente (Douglas)
 - Search Console: aprovado (propriedade https://proximaia-30.github.io/new-electrik-demo/ verificada por metatag em 03/dez)
